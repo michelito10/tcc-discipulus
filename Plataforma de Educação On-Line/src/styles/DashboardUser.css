@@ -1,0 +1,150 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap');
+
+.dashboard-user {
+  background-color: #111;
+  color: #fff;
+  min-height: 100vh;
+  padding: 30px;
+  font-family: "Montserrat", sans-serif;
+}
+
+.titulo {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 30px;
+  color: #a259ff;
+}
+
+.cursos-grid {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+
+.curso-card {
+  background: #1e1e1e;
+  border-radius: 12px;
+  padding: 20px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.4);
+}
+
+.curso-card:hover {
+  background: #2a2a2a;
+  transform: translateY(-3px);
+}
+
+.curso-card h3 {
+  margin: 0 0 10px 0;
+  color: #a259ff;
+}
+
+.curso-card p {
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+.nivel {
+  display: inline-block;
+  margin-top: 10px;
+  font-size: 0.8rem;
+  background: #a259ff;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-weight: 600;
+}
+
+.sem-cursos {
+  text-align: center;
+  opacity: 0.7;
+  margin-top: 40px;
+}
+
+/* === MODAL === */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  animation: fadeIn 0.3s ease;
+  z-index: 1000;
+}
+
+.modal-conteudo {
+  background: #1e1e1e;
+  border-radius: 15px;
+  padding: 25px;
+  max-width: 500px;
+  width: 90%;
+  text-align: center;
+  animation: slideUp 0.4s ease;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.6);
+}
+
+.modal-conteudo h2 {
+  color: #a259ff;
+  margin-bottom: 15px;
+}
+
+.descricao {
+  font-size: 0.95rem;
+  opacity: 0.9;
+  margin-bottom: 10px;
+}
+
+.nivel-info {
+  margin-bottom: 20px;
+}
+
+.video-container {
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 20px;
+  box-shadow: 0 0 10px rgba(162, 89, 255, 0.4);
+}
+
+.btn-fechar {
+  background: #a259ff;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+  margin: 15px;
+}
+
+.btn-fechar:hover {
+  background: #8e3dfb;
+}
+
+.btn-certificado {
+  background: #a259ff;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn-certificado:hover {
+  background: #8e3dfb;
+}
+
+/* Animações */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from { transform: translateY(20px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}

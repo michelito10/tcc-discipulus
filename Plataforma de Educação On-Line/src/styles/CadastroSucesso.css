@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Jersey+15&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+.cadastro-sucesso-wrapper {
+    height: 100vh;
+    background: url('../assets/login_e_cadastro.png') no-repeat center center/cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.cadastro-sucesso-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 2rem;
+    text-align: center;
+    background-color: #000000;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgb(0, 0, 0);
+}
+
+.cadastro-sucesso-container h2 {
+    color: #a259ff;
+    margin-bottom: 1rem;
+    font-size: 30pt;
+    font-family: "Jersey 15", sans-serif;
+}
+
+.cadastro-sucesso-container p {
+    font-size: 1.1rem;
+    color: #ffffff;
+    margin-bottom: 2rem;
+    font-size: 16pt;
+    font-family: "Montserrat", sans-serif;
+}
+
+.cadastro-sucesso-container button {
+    padding: 0.8rem 2rem;
+    background-color: #a259ff;
+    border: none;
+    color: white;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    font-size: 14pt;
+    font-family: "Montserrat", sans-serif;
+}
+
+.cadastro-sucesso-container button:hover {
+    background-color: #8a3fd9;
+}

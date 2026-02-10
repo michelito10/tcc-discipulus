@@ -1,0 +1,122 @@
+@import url('https://fonts.googleapis.com/css2?family=Jersey+15&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+.sobre {
+  height: 100vh;
+  background: url('../assets/criadores_fundo.png') no-repeat center center/cover;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-around; /* espaça bem o texto e a imagem */
+  font-family: "Jersey 15", sans-serif;
+  position: relative;
+  gap: 40px; /* dá um espacinho entre imagem e texto */
+  padding: 0 5%;
+}
+
+.sobre::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.75);
+}
+
+.sobre-content {
+  position: relative;
+  z-index: 1;
+  max-width: 600px;
+  text-align: justify;
+}
+
+.sobre h1 {
+  font-size: 4.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  line-height: 1.2;
+}
+
+.sobre h1 span {
+  color: #a259ff;
+}
+
+.sobre p {
+  font-size: 1.6rem;
+  margin-bottom: 2rem;
+  color: #ccc;
+}
+
+.sobre button {
+  background-color: #a259ff;
+  color: white;
+  border: none;
+  padding: 0.8rem 2rem;
+  font-size: 1.5rem;
+  font-weight: bold;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  font-family: "Jersey 15", sans-serif;
+}
+
+.sobre button:hover {
+  background-color: #8a3fd9;
+}
+
+.sobre-imagem {
+  position: relative;
+  z-index: 1;
+  flex-shrink: 0;
+}
+
+.sobre-imagem img {
+  width: 700px;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(162, 89, 255, 0.4);
+  transition: transform 0.3s ease;
+}
+
+.sobre-imagem img:hover {
+  transform: scale(1.05);
+}
+
+/* 🔹 Responsividade — pra não quebrar no mobile */
+@media (max-width: 900px) {
+  .sobre {
+    flex-direction: column;
+    text-align: center;
+    padding: 40px 5%;
+    gap: 30px;
+  }
+
+  .sobre-content {
+    text-align: center;
+  }
+
+  .sobre-imagem img {
+    width: 300px;
+  }
+
+  .sobre h1 {
+    font-size: 3rem;
+  }
+
+  .sobre p {
+    font-size: 1.4rem;
+  }
+}
+
+.legenda {
+  margin-top: 12px;
+  font-size: 1.2rem;
+  color: #ddd;
+  font-family: "Jersey 15", sans-serif;
+  text-align: center;
+  max-width: 700px;
+  line-height: 1.4;
+  opacity: 0.9;
+}
+
+.legenda strong {
+  color: #a259ff;
+  font-weight: 600;
+}

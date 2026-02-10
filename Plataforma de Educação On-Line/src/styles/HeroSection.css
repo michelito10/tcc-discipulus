@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=Jersey+15&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+.hero {
+  height: 100vh;
+  background: url('../assets/background_início.jpg') no-repeat center center/cover;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-family: "Jersey 15", sans-serif;
+  position: relative;
+}
+
+.hero-logo {
+  height: 200px;
+  transition: transform 0.3s ease;
+}
+
+.hero-logo:hover {
+  transform: scale(1.1);
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.75);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 1100px;
+}
+
+.hero h1 {
+  font-size: 5rem;
+  font-weight: 700;
+  margin-top: auto;
+  margin-bottom: auto;
+  line-height: 1.2;
+}
+
+.hero h1 span {
+  color: #a259ff;
+}
+
+.hero p {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  color: #ccc;
+}
+
+.hero button {
+  background-color: #a259ff;
+  color: white;
+  border: none;
+  padding: 0.8rem 2rem;
+  font-size: 1.5rem;
+  font-weight: bold;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  font-family: "Jersey 15", sans-serif;
+}
+
+.hero button:hover {
+  background-color: #8a3fd9;
+}
